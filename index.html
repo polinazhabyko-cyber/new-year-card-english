@@ -1,0 +1,1030 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Gentle New Year · Year of the Sheep&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@500;600;700;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-cream: #f8f3e8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-cream-soft: #fdfaf2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--dusty-blue: #8298ad;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--dusty-blue-soft: #a9bccf;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--sage-green: #718f62;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--sage-light: #9bb58b;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--soft-pink: #f3b0a4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--peach-blush: #f7cfc4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--warm-red: #d15343;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--warm-red-soft: #e27364;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--gold-star: #e9b53c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--gold-light: #fbe4a0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ink: #332d29;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ink-soft: #6c615a;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card-paper: #fffdf8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-tap-highlight-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html, body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100dvh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Nunito', 'PingFang SC', 'Microsoft YaHei', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at 50% 15%, #fdfaf2 0%, #f4ede0 60%, #e8dfd0 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>user-select: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Soft paper grain / speckles */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-image:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(rgba(130, 152, 173, 0.12) 1.5px, transparent 1.5px),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(rgba(209, 83, 67, 0.07) 1.5px, transparent 1.5px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: 42px 42px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-position: 0 0, 21px 21px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>#fxCanvas {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 50;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Floating soft snow &amp; stars */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ambient-snow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.snow-dot {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: driftDown linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes driftDown {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: translateY(-10vh) translateX(0) scale(0.8); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>15% { opacity: 0.85; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>85% { opacity: 0.85; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: translateY(110vh) translateX(28px) scale(1.05); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ================= STAGE 1: SOFT ENVELOPE ================= */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#envelopeStage {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 20;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>#envelopeStage.hidden {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(0.74) translateY(50px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-wrapper {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: min(82vw, 300px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>aspect-ratio: 3 / 4.1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>perspective: 1000px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: envelopeFloat 3.4s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes envelopeFloat {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0%, 100% { transform: translateY(0) rotate(-1.2deg); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>50% { transform: translateY(-8px) rotate(1.2deg); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(155deg, #8ca1b6 0%, #758ba0 60%, #64798e 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 18px 40px rgba(100, 121, 142, 0.32),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>inset 0 0 0 2.5px rgba(255, 250, 235, 0.55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: visible;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.35s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-wrapper:hover .envelope {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1.025);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px dashed rgba(255, 250, 235, 0.65);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-flap {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 38%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, #9bb0c4 0%, #8298ad 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px 20px 50% 50% / 20px 20px 24% 24%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform-origin: top center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 4px 10px rgba(70, 90, 110, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 2px solid rgba(255, 250, 235, 0.65);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Red ribbon bow seal */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-seal {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 65%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 64px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 64px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at 35% 35%, #fbe4a0, #e9b53c 70%, #c98f20 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 3px solid #fffdf6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 4px 12px rgba(100, 70, 20, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Caveat', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--warm-red);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.5s ease, opacity 0.4s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-body-decor {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 26%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fffaf0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-sublabel {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Caveat', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.45rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fdf6e6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 1px 3px rgba(50, 70, 90, 0.35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope-year {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.86rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fdf6e6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(70, 90, 110, 0.36);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 4px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 250, 235, 0.55);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tap-hint {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 253, 248, 0.95);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid var(--dusty-blue-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--dusty-blue);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 6px 18px rgba(130, 152, 173, 0.22);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: pulseHint 2.1s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes pulseHint {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0%, 100% { transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>50% { transform: scale(1.05); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ================= STAGE 2: GENTLE CARD ================= */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#cardStage {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 15;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: min(94vw, 470px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 16px auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(0.78) translateY(60px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.65s ease, transform 0.8s cubic-bezier(0.22, 1.25, 0.36, 1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>#cardStage.visible {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1) translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--card-paper);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0 0 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 20px 45px rgba(130, 152, 173, 0.22),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 4px 14px rgba(160, 140, 110, 0.14),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>inset 0 0 0 2px #efe5d3;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 2px solid #e5d9c5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Dusty-blue watercolor-style top scene like 2nd reference image */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.winter-scene {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, #7c93a8 0%, #8ea5ba 70%, #e9e1d2 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 18px 16px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Soft snow dots in scene */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.winter-scene::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-image:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(#fffdf8 2.5px, transparent 2.5px),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(rgba(255, 253, 248, 0.65) 1.8px, transparent 1.8px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: 58px 58px, 36px 36px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-position: 10px 14px, 26px 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.75;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Hand-drawn stars in scene */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.scene-stars {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: -12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.star-svg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 34px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 34px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.star-svg.pink {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.year-pill {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 3;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 253, 248, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--dusty-blue);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.82rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 4px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 3px 10px rgba(70, 90, 110, 0.16);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Goat illustration wrapper */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.goat-art-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: min(86%, 310px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: -6px auto -18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 3;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>filter: drop-shadow(0 6px 10px rgba(80, 95, 110, 0.14));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: goatFloat 3.6s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes goatFloat {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0%, 100% { transform: translateY(0px); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>50% { transform: translateY(-4px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.goat-svg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Greeting content area */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card-body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gentle-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Caveat', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(2.3rem, 7.5vw, 2.9rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--dusty-blue);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.05;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gentle-subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--warm-red-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 1.6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.greeting-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, #fdf8ee 0%, #f9f2e4 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid #eadcc6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 14px 15px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.greeting-main {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Fredoka', 'Nunito', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.18rem, 4.1vw, 1.4rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--warm-red);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.greeting-sub {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.56;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Fortune box */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fortune-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #f7f4ec;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px dashed var(--dusty-blue-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fortune-box.pop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: fortunePop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fbf2e1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--warm-red-soft);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes fortunePop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: scale(0.94); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>55% { transform: scale(1.03); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fortune-main {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Caveat', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.32rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--warm-red);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.15;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fortune-sub {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Buttons */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.actions {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.25fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Nunito', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.86rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.16s ease, box-shadow 0.2s ease, filter 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn:active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(0.96);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-soft-red {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #df6b5b 0%, #cb5546 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fffaf2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 5px 0 #a83e31, 0 8px 16px rgba(203, 85, 70, 0.28);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid #f7cdc4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-soft-red:active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 2px 0 #a83e31;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(3px) scale(0.98);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-sage {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #8eab7d 0%, #728f62 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fffdf7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 5px 0 #556e47, 0 8px 16px rgba(114, 143, 98, 0.26);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid #d7e5cd;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-sage:active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 2px 0 #556e47;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(3px) scale(0.98);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card-footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid #ece1cf;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #8a7d73;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.mini-bow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--warm-red);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 400px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.card-body {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.actions {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (min-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>#cardStage {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 480px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="ambient-snow" id="snowContainer"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;canvas id="fxCanvas"&gt;&lt;/canvas&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- STAGE 1: SOFT NEW YEAR ENVELOPE --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="envelopeStage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="envelope-wrapper" id="envelopeTrigger" title="Click to open your New Year card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="envelope"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="envelope-flap" id="envelopeFlap"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="envelope-seal" id="envelopeSeal"&gt;★&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="envelope-body-decor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="envelope-sublabel"&gt;A Gentle New Year&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="envelope-year"&gt;2027 · YEAR OF THE SHEEP&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tap-hint"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>✨ Tap to open the New Year card</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- STAGE 2: GENTLE NEW YEAR CARD --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;main id="cardStage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Dusty-blue watercolor-like winter scene with hand-drawn stars --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="winter-scene"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="scene-stars"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;svg class="star-svg" viewBox="0 0 40 40" fill="none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M20 3 L23 15 L35 17 L24 23 L27 36 L20 26 L12 36 L15 23 L5 17 L17 15 Z" stroke="#fffaf0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="year-pill"&gt;2027 · Year of the Sheep&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;svg class="star-svg pink" viewBox="0 0 40 40" fill="none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M20 4 L23 15 L34 18 L24 23 L26 34 L20 26 L14 34 L16 23 L6 18 L17 15 Z" fill="#f3b0a4"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Hand-painted gentle white goat with pine-tree hat &amp; pine sprig --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="goat-art-wrap" id="goatTrigger" title="Tap the goat for a gentle wish"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;svg class="goat-svg" viewBox="0 0 340 330" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Soft cream body with hand-painted strokes --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M96 330 C92 285 105 248 124 222 C136 206 150 198 168 196 C188 194 205 204 218 222 C238 248 256 286 268 330 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f7f2e7" stroke="#2f2b28" stroke-width="3.2" stroke-linejoin="round"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Sketchy fur brush strokes on body --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M132 258 C128 276 125 295 124 314" stroke="#d8d1c4" stroke-width="5" stroke-linecap="round" opacity="0.8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M158 268 C155 285 153 302 153 318" stroke="#e3dccf" stroke-width="4.5" stroke-linecap="round" opacity="0.85"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M192 264 C195 282 197 298 199 316" stroke="#d8d1c4" stroke-width="5" stroke-linecap="round" opacity="0.75"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M222 270 C228 288 232 304 236 318" stroke="#e3dccf" stroke-width="4" stroke-linecap="round" opacity="0.8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Sketchy black outline accents --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M108 292 C106 305 105 316 104 326" stroke="#2f2b28" stroke-width="2.2" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M252 290 C255 304 257 315 259 325" stroke="#2f2b28" stroke-width="2.2" stroke-linecap="round"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Left long ear --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M128 164 C95 162 58 168 46 186 C38 198 52 214 74 214 C96 214 118 198 132 184 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f7f2e7" stroke="#2f2b28" stroke-width="3.2" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M68 190 C56 194 55 204 68 206 C82 208 102 198 112 188 C98 184 82 185 68 190 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f3b0a4"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Right long ear --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M214 176 C238 188 268 208 282 224 C292 236 282 248 264 246 C244 244 222 222 208 196 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f7f2e7" stroke="#2f2b28" stroke-width="3.2" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M228 196 C244 208 262 222 270 230 C264 236 250 230 236 218 C226 208 222 200 228 196 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f3b0a4"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Left horn (striped beige) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M142 142 C124 118 118 92 132 78 C144 66 164 78 172 98 C178 112 176 128 168 142 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#d9c6a5" stroke="#2f2b28" stroke-width="3.2" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M136 112 C146 108 158 112 168 120" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M132 94 C142 90 152 94 164 102" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Right horn --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M188 136 C198 112 214 92 232 92 C246 92 250 108 240 124 C230 140 214 150 200 154 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#d9c6a5" stroke="#2f2b28" stroke-width="3.2" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M204 124 C214 122 226 126 236 134" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M216 106 C225 105 234 110 242 117" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Cute mini pine-tree hat on head --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;g transform="translate(182, 34) rotate(8)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;!-- Yellow star on top --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M28 4 L34 18 L48 20 L37 30 L40 44 L28 36 L16 44 L19 30 L8 20 L22 18 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fill="#e9b53c"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;!-- Green tree layers --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M28 34 L52 72 L4 72 Z" fill="#718f62" stroke="#2f2b28" stroke-width="2.6" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M28 56 L58 96 L-2 96 Z" fill="#7f9d6e" stroke="#2f2b28" stroke-width="2.6" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M28 76 L64 114 L-8 114 Z" fill="#718f62" stroke="#2f2b28" stroke-width="2.6" stroke-linejoin="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;!-- Red ribbon swirl &amp; ornaments --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M8 78 Q28 86 50 76 M0 100 Q28 108 58 96" stroke="#d15343" stroke-width="2.4" fill="none" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="20" cy="82" r="4" fill="#e9b53c"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="40" cy="92" r="4.5" fill="#d15343"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="24" cy="102" r="3.8" fill="#fffdf8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="48" cy="68" r="3.5" fill="#d15343"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/g&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Goat head (soft cream oval) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M122 152 C122 122 148 108 174 108 C202 108 228 124 228 154 C228 184 202 204 174 204 C146 204 122 184 122 152 Z"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>fill="#f7f2e7" stroke="#2f2b28" stroke-width="3.2"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Soft gray/beige brush strokes on forehead --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M166 122 L162 142 M184 124 L182 144" stroke="#d8d1c4" stroke-width="4.5" stroke-linecap="round" opacity="0.75"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Rosy cheeks with tiny freckles --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ellipse cx="136" cy="166" rx="14" ry="11" fill="#f3b0a4" opacity="0.85"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ellipse cx="212" cy="170" rx="14" ry="11" fill="#f3b0a4" opacity="0.85"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Freckle dots --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="132" cy="164" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="138" cy="166" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="134" cy="170" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="206" cy="168" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="212" cy="170" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="209" cy="174" r="1.6" fill="#2f2b28"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Gentle eyes with lashes --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="154" cy="150" r="8.5" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="152" cy="147" r="2.5" fill="#fffdf8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M144 142 Q154 134 164 141" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round" fill="none"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="194" cy="154" r="8.5" fill="#2f2b28"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;circle cx="192" cy="151" r="2.5" fill="#fffdf8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M184 146 Q195 139 205 147" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round" fill="none"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Little pink nose &amp; sweet smile --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ellipse cx="174" cy="168" rx="6.5" ry="4.5" fill="#f3b0a4" stroke="#2f2b28" stroke-width="1.8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M174 173 L174 180 M174 180 C166 184 160 180 158 175 M174 180 C182 184 188 180 190 175"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>stroke="#2f2b28" stroke-width="2.6" stroke-linecap="round" fill="none"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Red ribbon tied around neck --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M130 192 Q172 214 216 196" stroke="#d15343" stroke-width="4.5" fill="none" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Bow loops &amp; tails --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M170 206 C156 202 152 214 164 218 C172 220 176 212 172 208 Z" fill="#d15343" stroke="#2f2b28" stroke-width="2"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M174 208 C188 204 194 216 182 220 C174 222 170 214 172 210 Z" fill="#d15343" stroke="#2f2b28" stroke-width="2"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M170 216 L162 242 M176 216 L184 242" stroke="#d15343" stroke-width="3.5" stroke-linecap="round"/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Pine sprig with red berries tucked by ribbon --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;g transform="translate(196, 182) rotate(14)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M0 6 Q28 20 62 26" stroke="#4c6643" stroke-width="3.5" fill="none" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;!-- Pine needles --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M12 10 L6 0 M16 12 L14 2 M22 14 L22 4 M28 16 L30 6 M34 18 L38 9 M42 21 L48 13 M50 23 L58 17"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>stroke="#718f62" stroke-width="3.5" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M14 14 L8 24 M20 16 L16 26 M26 18 L24 28 M34 20 L34 30 M42 22 L44 31 M50 24 L54 32"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>stroke="#5d7a50" stroke-width="3.5" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;!-- Red berries --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="24" cy="14" r="4.5" fill="#d15343" stroke="#2f2b28" stroke-width="1.5"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="36" cy="19" r="4.5" fill="#d15343" stroke="#2f2b28" stroke-width="1.5"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="46" cy="23" r="4.2" fill="#d15343" stroke="#2f2b28" stroke-width="1.5"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="56" cy="26" r="4" fill="#d15343" stroke="#2f2b28" stroke-width="1.5"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/g&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Little hand-drawn sparkle lines near ears/hat --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M112 118 L104 110 M118 112 L114 102" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path d="M246 128 L254 120 M252 134 L260 128" stroke="#2f2b28" stroke-width="2.4" stroke-linecap="round"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Gentle New Year title --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="gentle-title"&gt;Happy New Year&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="gentle-subtitle"&gt;A gentle wish for the Year of the Sheep&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- English congratulations &amp; warm wishes --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="greeting-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="greeting-main"&gt;Wishing you a soft, peaceful &amp;amp; joyful New Year!&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="greeting-sub"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>May this year bring you gentle mornings, warm laughter, quiet magic, and every little dream fulfilled.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Wishing you and your loved ones health, harmony, and endless blessings throughout the year.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Fortune / Blessing box --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="fortune-box" id="fortuneBox"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="fortune-main" id="fortuneMain"&gt;✨ Tap below for a gentle New Year blessing ✨&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="fortune-sub" id="fortuneSub"&gt;A soft little wish is waiting just for you&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Action buttons --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="btn btn-soft-red" id="btnWish"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>✨ Make a Wish · Soft Starlight</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="btn btn-sage" id="btnSnow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>❄️ Gentle Snowfall</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card-footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;🌿 Warm wishes · Peace &amp;amp; Soft Joy&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mini-bow"&gt;🎀 2027&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ============================================================</p>
+<p class="p1"><span class="Apple-converted-space">       </span>1. SOFT AMBIENT SNOWFLAKES</p>
+<p class="p1"><span class="Apple-converted-space">       </span>============================================================ */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>(function createSnow() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const container = document.getElementById('snowContainer');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; 22; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const d = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.className = 'snow-dot';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const size = 4 + Math.random() * 7;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.width = size + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.height = size + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.left = Math.random() * 100 + 'vw';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.animationDuration = (8 + Math.random() * 9) + 's';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.animationDelay = (-Math.random() * 10) + 's';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.opacity = 0.35 + Math.random() * 0.45;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.appendChild(d);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>})();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ============================================================</p>
+<p class="p1"><span class="Apple-converted-space">       </span>2. GENTLE PARTICLE SYSTEM (PASTEL STARS, SNOW, PETALS, RIBBONS)</p>
+<p class="p1"><span class="Apple-converted-space">       </span>============================================================ */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const canvas = document.getElementById('fxCanvas');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ctx = canvas.getContext('2d');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let dpr = Math.min(window.devicePixelRatio || 1, 2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let width = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let height = window.innerHeight;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function resizeCanvas() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height = window.innerHeight;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>dpr = Math.min(window.devicePixelRatio || 1, 2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.width = width * dpr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.height = height * dpr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.setTransform(dpr, 0, 0, dpr, 0, 0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>resizeCanvas();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener('resize', resizeCanvas);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const particles = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let animationId = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const GENTLE_COLORS = ['#f3b0a4', '#e9b53c', '#8298ad', '#718f62', '#d15343', '#fffdf8', '#fbe4a0'];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function spawnGentleBurst(count, originX = width / 2, originY = height * 0.38, type = 'star') {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; count; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const angle = Math.random() * Math.PI * 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const speed = 1.8 + Math.random() * 6.5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particles.push({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>type: Math.random() &lt; 0.45 ? 'star' : (Math.random() &lt; 0.7 ? 'snow' : 'ribbon'),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>x: originX,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>y: originY,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vx: Math.cos(angle) * speed,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vy: Math.sin(angle) * speed - 2.2,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>gravity: type === 'snow' ? 0.06 : 0.12,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>drag: 0.97,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>size: 5 + Math.random() * 7,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>color: GENTLE_COLORS[Math.floor(Math.random() * GENTLE_COLORS.length)],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>rot: Math.random() * Math.PI * 2,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vRot: (Math.random() - 0.5) * 0.14,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>life: 1,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>decay: 0.008 + Math.random() * 0.007</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ensureLoop();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function spawnGentleSnowfall(count = 45) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; count; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particles.push({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>type: 'snow',</p>
+<p class="p1"><span class="Apple-converted-space">          </span>x: Math.random() * width,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>y: -20 - Math.random() * 160,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vx: (Math.random() - 0.5) * 0.8,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vy: 1.2 + Math.random() * 1.8,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>gravity: 0.01,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>drag: 0.995,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>size: 4 + Math.random() * 6.5,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>color: i % 3 === 0 ? '#fbe4a0' : '#fffdf8',</p>
+<p class="p1"><span class="Apple-converted-space">          </span>rot: Math.random() * Math.PI * 2,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>vRot: (Math.random() - 0.5) * 0.05,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>life: 1,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>decay: 0.0035 + Math.random() * 0.002,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>sway: Math.random() * Math.PI * 2,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>swaySpeed: 0.025 + Math.random() * 0.025</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ensureLoop();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function drawStar(x, y, r, color) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.save();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.translate(x, y);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillStyle = color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; 5; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const outerAngle = (i * Math.PI * 2) / 5 - Math.PI / 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const innerAngle = outerAngle + Math.PI / 5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ox = Math.cos(outerAngle) * r;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const oy = Math.sin(outerAngle) * r;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ix = Math.cos(innerAngle) * (r * 0.45);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iy = Math.sin(innerAngle) * (r * 0.45);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (i === 0) ctx.moveTo(ox, oy);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>else ctx.lineTo(ox, oy);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.lineTo(ix, iy);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.closePath();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fill();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.restore();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateAndRender() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.clearRect(0, 0, width, height);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = particles.length - 1; i &gt;= 0; i--) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const p = particles[i];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (p.sway !== undefined) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.sway += p.swaySpeed;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.x += Math.sin(p.sway) * 0.9 + p.vx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.vx *= p.drag;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.vy = p.vy * p.drag + p.gravity;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.x += p.vx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p.y += p.vy;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p.rot += p.vRot;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p.life -= p.decay;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (p.life &lt;= 0 || p.y &gt; height + 40) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>particles.splice(i, 1);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>continue;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.save();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.globalAlpha = Math.max(0, p.life);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (p.type === 'star') {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>drawStar(p.x, p.y, p.size * 0.9, p.color);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else if (p.type === 'snow') {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fillStyle = p.color;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.arc(p.x, p.y, p.size * 0.55, 0, Math.PI * 2);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fill();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>// soft ribbon/petal</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.translate(p.x, p.y);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.rotate(p.rot);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fillStyle = p.color;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.ellipse(0, 0, p.size * 0.65, p.size * 0.35, 0, 0, Math.PI * 2);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fill();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.restore();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (particles.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>animationId = requestAnimationFrame(updateAndRender);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>animationId = null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function ensureLoop() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!animationId) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>animationId = requestAnimationFrame(updateAndRender);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ============================================================</p>
+<p class="p1"><span class="Apple-converted-space">       </span>3. OPEN ENVELOPE -&gt; SHOW CARD</p>
+<p class="p1"><span class="Apple-converted-space">       </span>============================================================ */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const envelopeStage = document.getElementById('envelopeStage');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const envelopeFlap = document.getElementById('envelopeFlap');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const envelopeSeal = document.getElementById('envelopeSeal');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const envelopeTrigger = document.getElementById('envelopeTrigger');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const cardStage = document.getElementById('cardStage');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let isOpened = false;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function openCard() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (isOpened) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>isOpened = true;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>envelopeFlap.style.transform = 'rotateX(175deg)';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>envelopeSeal.style.transform = 'translate(-50%, -50%) scale(1.3) rotate(20deg)';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>envelopeSeal.style.opacity = '0';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleBurst(55, width / 2, height * 0.45, 'star');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleSnowfall(25);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>envelopeStage.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cardStage.classList.add('visible');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, 420);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>envelopeTrigger.addEventListener('click', openCard);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>envelopeStage.addEventListener('click', openCard);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ============================================================</p>
+<p class="p1"><span class="Apple-converted-space">       </span>4. GENTLE BLESSINGS &amp; BUTTONS</p>
+<p class="p1"><span class="Apple-converted-space">       </span>============================================================ */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const blessings = [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'May your days be soft as snow and warm as golden light.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'Wishing you peace, quiet joy, and gentle surprises all year.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'May this New Year bring you health, harmony, and heartfelt smiles.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'Every step forward filled with grace and kindness.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'May your home be full of laughter and your heart full of calm.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'A gentle, blessed beginning to the Year of the Sheep.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'May little miracles find you in ordinary moments.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'Soft mornings, cozy evenings, and dreams that gently come true.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'Wishing you warm company and endless inspiration.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'May the new year bloom softly in every corner of your life.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>main: 'May good fortune walk gently beside you every single day.',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sub: 'Sweet moments, bright hopes, and lasting happiness.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let lastIdx = -1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fortuneBox = document.getElementById('fortuneBox');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fortuneMain = document.getElementById('fortuneMain');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fortuneSub = document.getElementById('fortuneSub');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showGentleBlessing() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let idx;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>do {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>idx = Math.floor(Math.random() * blessings.length);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} while (idx === lastIdx &amp;&amp; blessings.length &gt; 1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lastIdx = idx;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const b = blessings[idx];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fortuneBox.classList.remove('pop');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>void fortuneBox.offsetWidth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fortuneBox.classList.add('pop');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>fortuneMain.textContent = b.main;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fortuneSub.textContent = b.sub;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('btnWish').addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>showGentleBlessing();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const rect = e.currentTarget.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleBurst(42, rect.left + rect.width / 2, rect.top, 'star');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; spawnGentleBurst(30, width * 0.35, height * 0.28, 'star'), 160);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; spawnGentleBurst(30, width * 0.68, height * 0.3, 'star'), 300);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('btnSnow').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>showGentleBlessing();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleSnowfall(55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleBurst(28, width / 2, height * 0.32, 'snow');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('goatTrigger').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const rect = document.getElementById('goatTrigger').getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>spawnGentleBurst(30, rect.left + rect.width / 2, rect.top + rect.height * 0.4, 'star');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>showGentleBlessing();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
